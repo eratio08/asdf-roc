@@ -14,6 +14,7 @@
 ## Dependencies
 
 - `bash`, `curl`, `tar`, and [POSIX utilities](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html).
+- A SHA-256 tool (`sha256sum` or `shasum`) for releases that publish checksums.
 
 
 ## Install
